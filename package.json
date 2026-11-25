@@ -1,0 +1,13 @@
+{
+  "name": "theme-flash",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/extension.test.mjs",
+    "package": "rm -f theme-flash.zip && cd src && zip -qr ../theme-flash.zip ."
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}
