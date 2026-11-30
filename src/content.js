@@ -11,7 +11,7 @@
     bottom: 0;
     width: 100vw;
     height: 100vh;
-    background-color: ${prefersDark ? '#000000' : '#ffffff'};
+    background-color: ${prefersDark ? '#1e1e1e' : '#f5f5f5'};
     z-index: 2147483647;
     margin: 0;
     padding: 0;

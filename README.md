@@ -4,8 +4,8 @@ Theme Flash is a Chrome extension that stops the bright flash when a page loads.
 
 ![Less flash. More flow. Theme Flash covers the page in a color that matches your mode while it loads.](assets/theme-flash-marketing.png)
 
-- If your system (or Chrome) uses **dark mode**, the loading screen is **black**.
-- If your system (or Chrome) uses **light mode**, the loading screen is **white**.
+- If your system (or Chrome) uses **dark mode**, the loading screen is **dark gray** (`#1e1e1e`).
+- If your system (or Chrome) uses **light mode**, the loading screen is **off-white** (`#f5f5f5`).
 
 You do not have to turn the extension on and off when you change modes.
 
@@ -14,7 +14,7 @@ It works the same as [Dark Flash](https://chromewebstore.google.com/detail/dark-
 ## How it works
 
 1. Chrome runs `src/content.js` on each page at `document_start`. This is before the page draws.
-2. The script puts a full-screen overlay on the page. The overlay is black in dark mode and white in light mode.
+2. The script puts a full-screen overlay on the page. The overlay is dark gray (`#1e1e1e`) in dark mode and off-white (`#f5f5f5`) in light mode. These soft colors are less harsh than pure black or pure white.
 3. When the page sends `DOMContentLoaded` or `load`, the overlay fades out in 0.3 seconds and is removed.
 
 Chrome's appearance setting controls the mode. Go to `chrome://settings/appearance` > **Mode**. If you set it to **Device**, Chrome follows your laptop's light or dark mode.

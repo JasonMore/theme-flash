@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Theme Flash",
   "version": "1.0.0",
-  "description": "Stops the page-load flash. Shows a black screen in dark mode and a white screen in light mode.",
+  "description": "Stops the page-load flash. Shows a dark gray screen in dark mode and an off-white screen in light mode.",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",

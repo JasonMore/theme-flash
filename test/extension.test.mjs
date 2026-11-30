@@ -37,8 +37,8 @@ try {
   const dark = await overlayColor('dark');
   const light = await overlayColor('light');
   console.log({ dark, light });
-  assert.equal(dark.color, 'rgb(0, 0, 0)');
-  assert.equal(light.color, 'rgb(255, 255, 255)');
+  assert.equal(dark.color, 'rgb(30, 30, 30)');
+  assert.equal(light.color, 'rgb(245, 245, 245)');
   assert.ok(dark.removed && light.removed, 'overlay should be removed after load');
   console.log('PASS');
 } finally {

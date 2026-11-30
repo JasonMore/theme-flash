@@ -30,14 +30,14 @@ Reference: [Publish in the Chrome Web Store](https://developer.chrome.com/docs/w
 
 **Store listing** tab:
 
-- **Description**: "Stops the white flash when a page loads. In dark mode the loading screen is black. In light mode it is white. It follows your system or Chrome theme automatically, so you do not have to turn it on and off."
+- **Description**: "Stops the white flash when a page loads. In dark mode the loading screen is a soft dark gray. In light mode it is a soft off-white. It follows your system or Chrome theme automatically, so you do not have to turn it on and off."
 - **Category**: Tools.
 - **Icon**: `src/icons/icon128.png`.
 - **Screenshot**: at least one, 1280x800 or 640x400. A screenshot of a page in dark mode is sufficient.
 
 **Privacy** tab:
 
-- **Single purpose**: "Shows a black or white overlay while a page loads, to match the user's color scheme and prevent a bright flash."
+- **Single purpose**: "Shows a dark gray or off-white overlay while a page loads, to match the user's color scheme and prevent a bright flash."
 - **Permission justification** for the content script on all sites: "The overlay must run on every page the user opens, at the start of page load, to prevent the flash."
 - **Remote code**: No.
 - **Data usage**: Check none of the boxes. Certify that you do not collect or use data.
