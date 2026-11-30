@@ -2,6 +2,8 @@
 
 Theme Flash is a Chrome extension that stops the bright flash when a page loads.
 
+![Less flash. More flow. Theme Flash covers the page in a color that matches your mode while it loads.](assets/theme-flash-marketing.png)
+
 - If your system (or Chrome) uses **dark mode**, the loading screen is **dark gray** (`#1e1e1e`).
 - If your system (or Chrome) uses **light mode**, the loading screen is **off-white** (`#f5f5f5`).
 
